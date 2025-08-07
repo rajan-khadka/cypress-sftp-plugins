@@ -1,0 +1,19 @@
+{
+  "name": "sftp-connection-e2e",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "cypress": "^14.5.3"
+  },
+  "dependencies": {
+    "ssh2-sftp-client": "^12.0.1"
+  }
+}
